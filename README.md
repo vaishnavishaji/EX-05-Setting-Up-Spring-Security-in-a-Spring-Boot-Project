@@ -24,7 +24,8 @@ Run and test the app using a browser or Postman:
 Secure endpoints will prompt for username and password.
 
 ## PROGRAM CODE:
-###pom.xml (Dependencies)
+### 
+pom.xml (Dependencies)
 <dependencies>
     <dependency>
         <groupId>org.springframework.boot</groupId>
@@ -74,3 +75,12 @@ public class HelloController {
         return "This is a secured endpoint. You are authenticated!";
     }
 }
+
+## Output
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/78cd0aca-3f1c-4164-a8f4-f884c3fdba1c" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e8cac744-1115-4047-9419-c08d408843bc" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7bea4752-88b3-4d11-a6a1-0cc30d4f42c3" />
+
+## Result
+Spring Security was successfully implemented in the Spring Boot project to secure endpoints using Basic Authentication and role-based access control.
+
